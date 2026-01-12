@@ -652,20 +652,12 @@ class SmartVisionApp:
             self._cleanup_windows()
 
 if __name__ == "__main__":
-    # DroidCam URL - Using IP from your DroidCam app
-    # Available IPs:
-    # - WiFi IP: 192.168.1.8
-    # - Device IPs: 100.123.251.230 or 10.171.3.216
-    # Using WiFi IP (192.168.1.8) - change to other IPs if needed
-    droidcam_url = "http://192.168.1.8:4747/video"
-    # Alternatives:
-    # droidcam_url = "http://10.171.3.216:4747/video"
-    # droidcam_url = "http://100.123.251.230:4747/video"
-    
-    # Choose video source:
-    # - Use 0 for local webcam
-    # - Use droidcam_url for DroidCam wireless camera
-    video_source = droidcam_url  # Changed to use DroidCam - set to 0 for webcam
-    
+    # Use DroidCam PC Client as webcam
+    # 0 = laptop webcam
+    # 1 = DroidCam (most common)
+    # Try 2 if 1 does not work
+
+    video_source = 1
+
     app = SmartVisionApp(source=video_source)
     app.run()
